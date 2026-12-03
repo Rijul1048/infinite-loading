@@ -4,45 +4,85 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Loading...</title>
-
+    <title>Student Certificate Details</title>
     <style>
+        * {
+            box-sizing: border-box;
+        }
+
         body {
             margin: 0;
-            height: 100dvh;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            flex-direction: column;
-            background: #ffffff;
+            background: #f5f6f8;
             font-family: Arial, sans-serif;
+            color: #222;
         }
 
-        .loader {
-            width: 45px;
-            height: 45px;
-            border: 4px solid #e5e7eb;
-            border-top: 4px solid #2563eb;
-            border-radius: 50%;
-            animation: spin 1s linear infinite;
+        header {
+            background: #fff;
+            padding: 24px;
+            text-align: center;
+            border-bottom: 1px solid #ddd;
         }
 
-        @keyframes spin {
-            0% { transform: rotate(0deg); }
-            100% { transform: rotate(360deg); }
+        .container {
+            max-width: 750px;
+            margin: 50px auto;
+            padding: 30px;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.07);
         }
 
-        p {
-            margin-top: 20px;
-            font-size: 15px;
-            color: #6b7280;
+        h2 {
+            margin-top: 0;
+            padding-bottom: 15px;
+            border-bottom: 1px solid #ddd;
+        }
+
+        .details p {
+            font-size: 16px;
+            line-height: 1.8;
+            margin: 12px 0;
+        }
+
+        .notice {
+            padding: 12px;
+            background: #fff8e5;
+            color: #795500;
+            border-radius: 5px;
+            margin-bottom: 25px;
+            font-size: 14px;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                margin: 25px 15px;
+                padding: 20px;
+            }
         }
     </style>
 </head>
 <body>
 
-    <div class="loader"></div>
-    <p>Loading, please wait...</p>
+    <header>
+        <h1>Certificate Check</h1>
+    </header>
+
+    <main class="container">
+        <div class="notice">
+            Demo record — not an official certificate verification.
+        </div>
+
+        <h2>Student Details:</h2>
+
+        <div class="details">
+            <p><strong>Reference ID:</strong> WCI-2971781930026</p>
+            <p><strong>Name:</strong> Saksham Dube</p>
+            <p><strong>Address:</strong> 44 Kamal Vihar, Surya Enclave, Jalandhar, Punjab</p>
+            <p><strong>Course:</strong> Core Python Full Stack</p>
+            <p><strong>Duration:</strong> 01 / June / 2026 to 16 / July / 2026</p>
+        </div>
+    </main>
 
 </body>
 </html>
